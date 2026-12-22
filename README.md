@@ -35,7 +35,7 @@ and owns the whole path:
 | Documents bucket | Bring your own | Created and hardened (TLS-only, ACLs off, versioning, optional KMS, lifecycle) |
 | Embedding model / dimension check | No | Validated at `plan` time |
 | Trust policy | Bedrock service principal | Plus `aws:SourceAccount` / `aws:SourceArn` (confused-deputy protection) |
-| Tests | - | 118 `terraform test` cases, no AWS credentials needed |
+| Tests | - | 120 `terraform test` cases, no AWS credentials needed |
 | API stability | 0.x | 1.x (semver) |
 
 Use `aws-ia/terraform-aws-bedrock` instead when you need Bedrock Agents,
@@ -89,7 +89,8 @@ Examples:
 
 ```hcl
 module "bedrock_kb" {
-  source = "git::https://github.com/IngMatrix-PGB/terraform-aws-bedrock-vector-kb.git?ref=v1.1.0"
+  source  = "IngMatrix-PGB/bedrock-vector-kb/aws"
+  version = "~> 1.2"
 
   kbs = {
     default = {

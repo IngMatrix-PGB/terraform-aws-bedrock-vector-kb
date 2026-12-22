@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-21
+
+First version on the Terraform Registry. Backward compatible: no new
+required inputs and no changed resource addresses.
+
 ### Added
 
 - `examples/rag-e2e`: an end-to-end RAG service built on the module -
@@ -32,6 +37,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   replace resources. The detailed reference moved unchanged to `docs/`
   (operations, ingestion, encryption, chunking and embeddings, replacement,
   guardrails), with section references turned into links.
+- Usage examples install the module from the Terraform Registry.
 - Code comments and output descriptions point to the matching `docs/` file
   instead of README sections.
 
